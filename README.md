@@ -68,14 +68,14 @@ Notes:
 ### Option 1: with `uv` (recommended)
 
 ```zsh
-cd /Users/maxibertonalbornoz/Documents/Python/api_dev
+cd /Users/Documents/Python/api_dev
 uv sync
 ```
 
 ### Option 2: with `pip`
 
 ```zsh
-cd /Users/maxibertonalbornoz/Documents/Python/api_dev
+cd /Users/Documents/Python/api_dev
 python -m venv .venv
 source .venv/bin/activate
 pip install -e .
@@ -84,7 +84,7 @@ pip install -e .
 ## Run the Backend (FastAPI)
 
 ```zsh
-cd /Users/maxibertonalbornoz/Documents/Python/api_dev
+cd /Users/Documents/Python/api_dev
 python main.py
 ```
 
@@ -100,7 +100,7 @@ Docs:
 In a second terminal:
 
 ```zsh
-cd /Users/maxibertonalbornoz/Documents/Python/api_dev
+cd /Users/Documents/Python/api_dev
 streamlit run app/frontend.py
 ```
 
@@ -109,7 +109,7 @@ The frontend targets `API_BASE = http://localhost:8000` (defined in `app/fronten
 ## Run Tests
 
 ```zsh
-cd /Users/maxibertonalbornoz/Documents/Python/api_dev
+cd /Users/Documents/Python/api_dev
 pytest -q
 ```
 
